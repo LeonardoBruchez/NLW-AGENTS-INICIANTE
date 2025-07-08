@@ -1,2 +1,52 @@
 # NLW-AGENTS-INICIANTE
 Projeto Desenvolvido pela Rocketseat no NLW AGENTS Iniciante!
+
+# HTML
+
+- HyperText
+  - Textos puros, livros, revistas, jornais
+  - Links: Acessar outros documentos
+  - Imagens, vídeos, áudios
+- Markup
+- Marcação
+- Tags: <a> Link </a>
+- Atributos: <a href="https://www.rocketseat.com.br/"> </a>
+- Globais: id, class, ...
+- Language
+  - Linguagem
+  - Sintaxe: maneira de escrever
+
+# HTTP
+- HyperText
+- Transfer 
+  - Transferência
+- Protocol 
+  - Protocolo
+  - Conjunto de regras
+
+ # URL 
+- Uniform 
+  -  Uniforme
+- Resource
+  - Recurso
+- Locator
+  - Localizador
+Encontrar um recurso (html, css, js, pdf, png, jpg, mp4, mp3 ...)
+
+# IP 
+- Internet 
+  -  Rede mundial de computadores
+- Protocol
+  - Conjunto de regras
+Endereço do computado
+rocketseat.com.br (domínio)
+123.32.1.23 (ip)
+
+# DNS 
+- Domain 
+  - Domínio
+- Name 
+  - Nome
+- Server 
+  - Servidor
+
