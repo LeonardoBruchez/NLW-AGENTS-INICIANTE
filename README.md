@@ -50,3 +50,23 @@ rocketseat.com.br (domínio)
 - Server 
   - Servidor
 
+# CSS 
+
+- Cascading 
+  - Cascata
+  - Regras das escritas
+  - Hierarquia
+  - Especificidade
+- Style 
+  - Estilo
+- Sheet
+  - Folha
+
+De um arquivo que terá na sua sintaxe, declarações, propriedades e valores.
+A partir disso, o HTML é impactado visualmente
+
+- declaração
+- seletor
+-
+propriedade e valor
+
