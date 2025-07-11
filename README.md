@@ -147,5 +147,12 @@ O projeto é totalmente responsivo e funciona em:
 - Validação de campos obrigatórios
 - Tratamento de erros de API
 
+## 📸 Preview
 
-**Desenvolvido com ❤️ durante o NLW Agents Iniciante**
+🔗 [Acesse o portfólio online](https://leonardobruchez.github.io/NLW-AGENTS-INICIANTE/)  
+<br>
+<br>
+<div align="center">
+  <strong>Desenvolvido com ❤️ durante o NLW Agents Iniciante</strong>
+</div>
+
